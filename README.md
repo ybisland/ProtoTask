@@ -79,7 +79,7 @@ Restrictions:
 
 ## System Tick
 
-The system tick of Co8051 is designed as 1ms. It is stored as `co_tick_t`(aka. `uint32_t`) and is wraparound. Therefore, a single wait interval must be less than the half of `co_tick_t` range (`UINT32_MAX / 2`). 
+The system tick of Co8051 is designed as 1ms. It is stored as `co_tick_t`(aka. `uint32_t`) and is wraparound.
 
 For correct deadline comparison, any tick interval must be less than half the range of `co_tick_t` (i.e., `UINT32_MAX / 2`).
 
